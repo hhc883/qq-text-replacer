@@ -7,6 +7,9 @@
 
 两者都不修改 QQ 数据库、聊天记录、网络请求或发送内容，也不涉及 NTQQ 内部混淆类。
 
+- **GitHub 仓库**：<https://github.com/hhc883/qq-text-replacer>
+- **下载 APK**：[Releases · v1.1.0](https://github.com/hhc883/qq-text-replacer/releases/tag/v1.1.0)（`qq-text-replacer-v1.1.0-debug.apk`）
+
 ## 目录与文件
 
 ```text
@@ -120,7 +123,7 @@ qq-text-replacer/
 
 ## 安装与使用
 
-1. 安装 `dist/qq-text-replacer-v1.1.0-debug.apk`（覆盖安装旧版即可，包名相同，配置和逐条覆盖记录保留）。
+1. 安装 [v1.1.0 Release APK](https://github.com/hhc883/qq-text-replacer/releases/download/v1.1.0/qq-text-replacer-v1.1.0-debug.apk)（或本地 `dist/qq-text-replacer-v1.1.0-debug.apk` / 自行构建的 `app-debug.apk`；覆盖安装旧版即可，包名相同，配置和逐条覆盖记录保留）。
 2. LSPosed 管理器 → 模块 → 启用「QQ 文本替换」→ 作用域勾选 **QQ（com.tencent.mobileqq）**。
 3. **先强行停止「QQ 文本替换」这个模块应用，再重新打开它**，让 LSPosed 接管共享配置目录；否则保存会回退私有目录并给出黄色提示，QQ 读不到。
 4. 在配置页确认总开关、逐条修改开关和规则，点击「保存规则」；正常保存提示 `已保存，请强行停止 QQ 后生效`。
