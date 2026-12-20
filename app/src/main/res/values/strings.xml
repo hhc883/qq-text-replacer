@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QQ 文本替换</string>
+
+    <string name="header_title">QQ 文本替换</string>
+    <string name="header_subtitle">LSPosed 本地显示模块 · 全局规则 + 长按改单条</string>
+    <string name="header_badge">仅本机界面生效</string>
+
+    <string name="section_switches">替换开关</string>
+    <string name="switch_enabled">启用文本替换</string>
+    <string name="switch_enabled_hint">总开关。修改后点击底部「保存规则」，并强行停止 QQ 重新打开才会生效。</string>
+    <string name="switch_contains">包含匹配模式</string>
+    <string name="switch_contains_hint">关闭：整段文本完全一致才替换（推荐，不易误伤）。开启：文本中包含原文就替换，可能误伤界面文字。</string>
+
+    <string name="section_per_message">逐条修改</string>
+    <string name="switch_per_message">启用长按「修改这条」</string>
+    <string name="switch_per_message_hint">在 QQ 聊天里长按一条文本消息，菜单里会多出「修改这条」。只改这一条消息的本机显示，弹窗里可随时「恢复原样」，重启 QQ 后仍保留。若长按菜单没有出现该选项，说明当前 QQ 版本暂不兼容，不影响全局规则。</string>
+
+    <string name="section_rules">替换规则</string>
+    <string name="rule_count">有效规则 %1$d 条</string>
+    <string name="rule_count_placeholder">有效规则 0 条</string>
+    <string name="rules_format_hint">每行一条，格式：原文=&gt;替换后的文本</string>
+    <string name="rules_edit_hint">每行一条，例如：\n测试123=&gt;我V你50\n# 以 # 开头为注释</string>
+    <string name="rules_helper_hint">支持空行和 # 注释行；每行按第一个 =&gt; 分隔，重复的原文以后一条为准。</string>
+
+    <string name="validation_invalid_lines">第 %1$s 行格式无法识别，已自动忽略。正确格式：原文=&gt;替换后的文本</string>
+    <string name="validation_invalid_all">第 %1$s 行格式无法识别，当前没有有效规则；QQ 将使用内置测试规则：测试123 → 替换成功</string>
+    <string name="validation_empty_fallback">当前没有有效规则；QQ 将使用内置测试规则：测试123 → 替换成功</string>
+
+    <string name="action_save">保存规则</string>
+
+    <string name="toast_saved">已保存，请强行停止 QQ 后生效</string>
+    <string name="toast_saved_private_fallback">已保存到应用私有目录，但 QQ 无法读取。请在 LSPosed 中启用本模块并勾选 QQ，重新打开本应用后再保存一次。</string>
+    <string name="toast_save_failed">保存失败，请重试</string>
+
+    <string name="save_status_saved">已保存 %1$d 条有效规则 · 重启 QQ 后生效</string>
+    <string name="save_status_saved_no_rules">已保存配置，但暂无有效规则；QQ 将使用内置测试规则</string>
+    <string name="save_status_private_fallback">未启用 LSPosed 共享配置，QQ 无法读取本次保存。启用模块并勾选 QQ 后，请重新打开本应用再保存一次。</string>
+    <string name="save_status_failed">保存失败，规则未写入，请重试</string>
+
+    <string name="footer_note">保存后请强行停止 QQ 并重新打开。\n本模块只替换本机界面显示，不会修改聊天记录、数据库或发送内容。</string>
+</resources>
